@@ -4,42 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wayne Crasta</title>
-  <meta name="description" content="Wayne Crasta, University of Illinois Urbana-Champaign alum and Fighting Illini fan.">
+  <meta name="description" content="Wayne Crasta, software engineer.">
   <link rel="icon" href="data:,">
   <style>
     body {
-      max-width: 38rem;
-      margin: clamp(2rem, 9vh, 6rem) auto;
-      padding: 0 1rem;
-      color: #13294b;
-      background: white;
-      text-align: center;
-      font: 1.125rem/1.55 Georgia, serif;
+      max-width: 30rem;
+      margin: clamp(3rem, 14vh, 9rem) auto;
+      padding: 0 1.5rem;
+      color: #202938;
+      background: #fff;
+      font: 1.25rem/1.55 Georgia, serif;
     }
-    h1 {
-      margin: 0;
-      font: bold small-caps clamp(2rem, 9vw, 3rem)/1.2 Georgia, serif;
-    }
-    p {
-      margin: 1.25rem 0;
-      padding: 1.5rem 0;
-      border-block: 1px solid #ff5f05;
-      text-wrap: balance;
-    }
-    nav { display: flex; justify-content: center; gap: 2rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 2.75rem); line-height: 1.2; }
+    p { margin: .4rem 0 1rem; }
+    .location { margin: -.75rem 0 1rem; font-size: 1rem; color: #505967; }
     a { color: #164985; text-underline-offset: .18em; }
-    a:hover, a:focus-visible { color: #ae3800; }
+    a:hover, a:focus-visible { color: #963900; }
+    aside {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #d9dde3;
+      color: #505967;
+      font-size: 1.0625rem;
+    }
+    .cheer {
+      margin: 1rem 0 0;
+      color: #13294b;
+      font: 900 1.125rem/1.4 "Arial Black", Arial, sans-serif;
+    }
+    .cheer span {
+      margin-left: .4em;
+      color: #ff5f05;
+      letter-spacing: .08em;
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>Wayne Crasta</h1>
-    <p>I'm a University of Illinois at Urbana-Champaign alum<br>
-      and a huge Fighting Illini fan. <strong>Go Illini!</strong></p>
-    <nav aria-label="Profiles">
-      <a href="https://www.linkedin.com/in/waynecrasta">LinkedIn</a>
-      <a href="https://github.com/wac1996">GitHub</a>
-    </nav>
+    <p>Software engineer</p>
+    <p class="location"><span aria-hidden="true">📍</span> San Francisco, CA</p>
+    <p><a href="https://www.linkedin.com/in/waynecrasta">Message me on LinkedIn</a> if you’d like to chat about my work or the greatest artist to ever live, Drake.</p>
+    <aside>
+      In my free time, I enjoy watching all sports, but college basketball and college football are my favorites. I’m a University of Illinois alum and a die-hard Fighting Illini fan.
+      <p class="cheer">Go Illini! <span>I-L-L!</span></p>
+    </aside>
   </main>
 </body>
 </html>
